@@ -924,7 +924,7 @@
     "humAvg": 86.4,
     "humMin": 56.0,
     "humMax": 100.0,
-    "precAcc": 0.3
+    "precAcc": 0.2
   },
   "WJ": {
     "tempAvg": 15.6,
@@ -1077,7 +1077,7 @@
     "humAvg": 79.2,
     "humMin": 50.0,
     "humMax": 100.0,
-    "precAcc": 0.2
+    "precAcc": 0.1
   },
   "X3": {
     "tempAvg": 14.7,
@@ -1707,7 +1707,7 @@
     "humAvg": 85.7,
     "humMin": 27.0,
     "humMax": 100.0,
-    "precAcc": 125.5,
+    "precAcc": 125.3,
     "precMin": 0,
     "precMax": 20.0
   }

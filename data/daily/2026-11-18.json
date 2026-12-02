@@ -1698,7 +1698,7 @@
     "humAvg": 97.7,
     "humMin": 80.0,
     "humMax": 100.0,
-    "precAcc": 11.8
+    "precAcc": 12.7
   },
   "dayStats": {
     "tempAvg": 15.1,
@@ -1707,7 +1707,7 @@
     "humAvg": 78.3,
     "humMin": 40.0,
     "humMax": 100.0,
-    "precAcc": 712.0,
+    "precAcc": 712.9,
     "precMin": 0,
     "precMax": 20.4
   }

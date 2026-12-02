@@ -1050,7 +1050,7 @@
     "humAvg": 91.0,
     "humMin": 63.0,
     "humMax": 100.0,
-    "precAcc": 0.2
+    "precAcc": 0.1
   },
   "WX": {
     "tempAvg": 9.1,
@@ -1707,7 +1707,7 @@
     "humAvg": 81.9,
     "humMin": 10.0,
     "humMax": 100.0,
-    "precAcc": 10.6,
+    "precAcc": 10.5,
     "precMin": 0,
     "precMax": 2.1
   }
