@@ -1428,7 +1428,7 @@
     "humAvg": 88.0,
     "humMin": 55.0,
     "humMax": 99.0,
-    "precAcc": 0.2
+    "precAcc": 0.0
   },
   "YD": {
     "tempAvg": 3.7,
@@ -1707,7 +1707,7 @@
     "humAvg": 81.0,
     "humMin": 19.0,
     "humMax": 100.0,
-    "precAcc": 7.2,
+    "precAcc": 7.0,
     "precMin": 0,
     "precMax": 0.2
   }
