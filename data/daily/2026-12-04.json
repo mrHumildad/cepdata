@@ -1131,7 +1131,7 @@
     "humAvg": 81.6,
     "humMin": 63.0,
     "humMax": 96.0,
-    "precAcc": 0.1
+    "precAcc": 0.0
   },
   "X9": {
     "tempAvg": 10.2,
@@ -1230,7 +1230,7 @@
     "humAvg": 92.2,
     "humMin": 70.0,
     "humMax": 100.0,
-    "precAcc": 0.2
+    "precAcc": 0.0
   },
   "XK": {
     "tempAvg": 4.0,
@@ -1341,10 +1341,10 @@
     "precAcc": 0.0
   },
   "XX": {
-    "tempAvg": 8.3,
+    "tempAvg": 8.4,
     "tempMin": 7.2,
     "tempMax": 9.7,
-    "humAvg": 99.1,
+    "humAvg": 98.9,
     "humMin": 93.0,
     "humMax": 100.0,
     "precAcc": 0.0
@@ -1707,7 +1707,7 @@
     "humAvg": 88.9,
     "humMin": 25.0,
     "humMax": 100.0,
-    "precAcc": 6.8,
+    "precAcc": 6.5,
     "precMin": 0,
     "precMax": 0.8
   }
