@@ -1113,7 +1113,7 @@
     "humAvg": 96.8,
     "humMin": 87.0,
     "humMax": 100.0,
-    "precAcc": 0.3
+    "precAcc": 0.1
   },
   "X7": {
     "tempAvg": 7.9,
@@ -1707,7 +1707,7 @@
     "humAvg": 88.2,
     "humMin": 35.0,
     "humMax": 100.0,
-    "precAcc": 206.4,
+    "precAcc": 206.2,
     "precMin": 0,
     "precMax": 16.9
   }
