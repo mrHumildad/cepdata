@@ -1233,11 +1233,11 @@
     "precAcc": 0.0
   },
   "XK": {
-    "tempAvg": 5.1,
+    "tempAvg": 6.8,
     "tempMin": 4.9,
-    "tempMax": 5.5,
-    "humAvg": 49.3,
-    "humMin": 46.0,
+    "tempMax": 9.8,
+    "humAvg": 41.4,
+    "humMin": 35.0,
     "humMax": 53.0,
     "precAcc": 0.0
   },
