@@ -414,10 +414,10 @@
     "precAcc": 0.0
   },
   "MV": {
-    "tempAvg": 0.1,
+    "tempAvg": 0.0,
     "tempMin": -4.1,
     "tempMax": 9.9,
-    "humAvg": 91.8,
+    "humAvg": 92.0,
     "humMin": 69.0,
     "humMax": 97.0,
     "precAcc": 0.2
@@ -468,10 +468,10 @@
     "precAcc": 0.0
   },
   "U7": {
-    "tempAvg": 13.0,
-    "tempMin": 5.8,
+    "tempAvg": 12.9,
+    "tempMin": 5.7,
     "tempMax": 18.6,
-    "humAvg": 64.1,
+    "humAvg": 64.8,
     "humMin": 43.0,
     "humMax": 95.0,
     "precAcc": 0.0
@@ -495,12 +495,12 @@
     "precAcc": 0.0
   },
   "UB": {
-    "tempAvg": 10.1,
-    "tempMin": 2.4,
+    "tempAvg": 7.9,
+    "tempMin": 1.9,
     "tempMax": 18.4,
-    "humAvg": 73.3,
+    "humAvg": 82.2,
     "humMin": 41.0,
-    "humMax": 97.0,
+    "humMax": 100.0,
     "precAcc": 0.0
   },
   "UE": {
@@ -1236,7 +1236,7 @@
     "tempAvg": 6.0,
     "tempMin": 2.0,
     "tempMax": 9.7,
-    "humAvg": 40.9,
+    "humAvg": 40.6,
     "humMin": 19.0,
     "humMax": 71.0,
     "precAcc": 0.0
@@ -1449,10 +1449,10 @@
     "precAcc": 0.2
   },
   "YF": {
-    "tempAvg": 12.7,
+    "tempAvg": 12.8,
     "tempMin": 9.6,
     "tempMax": 15.7,
-    "humAvg": 65.6,
+    "humAvg": 65.0,
     "humMin": 54.0,
     "humMax": 81.0,
     "precAcc": 0.0
@@ -1704,7 +1704,7 @@
     "tempAvg": 6.2,
     "tempMin": -5.1,
     "tempMax": 19.7,
-    "humAvg": 79.7,
+    "humAvg": 79.8,
     "humMin": 3.0,
     "humMax": 100.0,
     "precAcc": 10.6,
