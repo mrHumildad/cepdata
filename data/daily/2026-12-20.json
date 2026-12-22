@@ -78,7 +78,7 @@
     "humAvg": 84.5,
     "humMin": 57.0,
     "humMax": 97.0,
-    "precAcc": 0.2
+    "precAcc": 0.0
   },
   "CJ": {
     "tempAvg": 4.8,
@@ -258,7 +258,7 @@
     "humAvg": 64.5,
     "humMin": 50.0,
     "humMax": 78.0,
-    "precAcc": 0.4
+    "precAcc": 0.0
   },
   "DI": {
     "tempAvg": 8.5,
@@ -1707,7 +1707,7 @@
     "humAvg": 72.0,
     "humMin": 30.0,
     "humMax": 100.0,
-    "precAcc": 172.3,
+    "precAcc": 171.7,
     "precMin": 0,
     "precMax": 30.1
   }
