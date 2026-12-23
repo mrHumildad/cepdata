@@ -1674,12 +1674,12 @@
     "precAcc": 1.2
   },
   "ZC": {
-    "tempAvg": -5.8,
+    "tempAvg": -5.0,
     "tempMin": -7.3,
-    "tempMax": -4.2,
-    "humAvg": 61.8,
+    "tempMax": -1.9,
+    "humAvg": 67.9,
     "humMin": 36.0,
-    "humMax": 83.0,
+    "humMax": 85.0,
     "precAcc": 0.0
   },
   "ZD": {
