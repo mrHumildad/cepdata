@@ -414,12 +414,12 @@
     "precAcc": 0.0
   },
   "MV": {
-    "tempAvg": 3.5,
-    "tempMin": -3.1,
+    "tempAvg": 2.2,
+    "tempMin": -3.2,
     "tempMax": 14.4,
-    "humAvg": 76.6,
+    "humAvg": 79.9,
     "humMin": 36.0,
-    "humMax": 92.0,
+    "humMax": 93.0,
     "precAcc": 0.0
   },
   "MW": {
@@ -861,7 +861,7 @@
     "humAvg": 95.9,
     "humMin": 74.0,
     "humMax": 100.0,
-    "precAcc": 0.2
+    "precAcc": 0.1
   },
   "W8": {
     "tempAvg": 7.8,
@@ -1707,7 +1707,7 @@
     "humAvg": 67.9,
     "humMin": 8.0,
     "humMax": 100.0,
-    "precAcc": 2.0,
+    "precAcc": 1.9,
     "precMin": 0,
     "precMax": 0.2
   }

@@ -789,7 +789,7 @@
     "humAvg": 97.5,
     "humMin": 94.0,
     "humMax": 99.0,
-    "precAcc": 4.1
+    "precAcc": 7.4
   },
   "VU": {
     "tempAvg": 9.9,
@@ -1653,7 +1653,7 @@
     "humAvg": 78.6,
     "humMin": 41.0,
     "humMax": 99.0,
-    "precAcc": 18.9
+    "precAcc": 19.3
   },
   "Z9": {
     "tempAvg": -1.2,
@@ -1707,7 +1707,7 @@
     "humAvg": 84.4,
     "humMin": 20.0,
     "humMax": 100.0,
-    "precAcc": 775.2,
+    "precAcc": 778.9,
     "precMin": 0,
     "precMax": 21.5
   }

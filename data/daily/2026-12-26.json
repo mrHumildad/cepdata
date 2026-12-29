@@ -414,10 +414,10 @@
     "precAcc": 0.0
   },
   "MV": {
-    "tempAvg": 3.7,
+    "tempAvg": 3.6,
     "tempMin": -1.3,
     "tempMax": 14.3,
-    "humAvg": 85.0,
+    "humAvg": 85.3,
     "humMin": 55.0,
     "humMax": 97.0,
     "precAcc": 0.0
