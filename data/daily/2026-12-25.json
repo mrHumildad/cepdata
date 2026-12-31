@@ -207,8 +207,8 @@
     "precAcc": 0.0
   },
   "D7": {
-    "tempAvg": 6.1,
-    "tempMin": 1.2,
+    "tempAvg": 5.6,
+    "tempMin": 0.4,
     "tempMax": 15.6,
     "humAvg": 86.6,
     "humMin": 49.0,
