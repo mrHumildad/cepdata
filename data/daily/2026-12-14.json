@@ -555,7 +555,7 @@
     "humAvg": 97.0,
     "humMin": 85.0,
     "humMax": 100.0,
-    "precAcc": 0.3
+    "precAcc": 0.2
   },
   "UK": {
     "tempAvg": 9.5,
@@ -969,7 +969,7 @@
     "humAvg": 65.2,
     "humMin": 26.0,
     "humMax": 100.0,
-    "precAcc": 0.2
+    "precAcc": 0.0
   },
   "WO": {
     "tempAvg": 9.1,
@@ -1059,7 +1059,7 @@
     "humAvg": 96.4,
     "humMin": 83.0,
     "humMax": 100.0,
-    "precAcc": 0.4
+    "precAcc": 0.3
   },
   "WZ": {
     "tempAvg": 9.5,
@@ -1707,7 +1707,7 @@
     "humAvg": 79.8,
     "humMin": 3.0,
     "humMax": 100.0,
-    "precAcc": 10.6,
+    "precAcc": 10.2,
     "precMin": 0,
     "precMax": 0.4
   }

@@ -420,7 +420,7 @@
     "humAvg": 90.0,
     "humMin": 67.0,
     "humMax": 96.0,
-    "precAcc": 0.1
+    "precAcc": 0.0
   },
   "MW": {
     "tempAvg": null,
@@ -1041,7 +1041,7 @@
     "humAvg": 88.0,
     "humMin": 49.0,
     "humMax": 100.0,
-    "precAcc": 0.2
+    "precAcc": 0.0
   },
   "WW": {
     "tempAvg": 3.3,
@@ -1599,7 +1599,7 @@
     "humAvg": 99.3,
     "humMin": 99.0,
     "humMax": 100.0,
-    "precAcc": 0.5
+    "precAcc": 0.4
   },
   "Z1": {
     "tempAvg": 3.5,
@@ -1707,8 +1707,8 @@
     "humAvg": 81.6,
     "humMin": 6.0,
     "humMax": 100.0,
-    "precAcc": 12.4,
+    "precAcc": 12.0,
     "precMin": 0,
-    "precMax": 0.5
+    "precMax": 0.4
   }
 }

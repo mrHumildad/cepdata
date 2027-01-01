@@ -510,7 +510,7 @@
     "humAvg": 84.3,
     "humMin": 62.0,
     "humMax": 99.0,
-    "precAcc": 0.2
+    "precAcc": 0.1
   },
   "UF": {
     "tempAvg": 6.9,
@@ -1707,7 +1707,7 @@
     "humAvg": 89.2,
     "humMin": 20.0,
     "humMax": 100.0,
-    "precAcc": 265.3,
+    "precAcc": 265.2,
     "precMin": 0,
     "precMax": 5.5
   }

@@ -186,7 +186,7 @@
     "humAvg": 84.3,
     "humMin": 56.0,
     "humMax": 97.0,
-    "precAcc": 0.2
+    "precAcc": 0.1
   },
   "D5": {
     "tempAvg": 8.8,
@@ -969,7 +969,7 @@
     "humAvg": 67.4,
     "humMin": 24.0,
     "humMax": 100.0,
-    "precAcc": 0.2
+    "precAcc": 0.0
   },
   "WO": {
     "tempAvg": 6.2,
@@ -1707,7 +1707,7 @@
     "humAvg": 81.2,
     "humMin": 6.0,
     "humMax": 100.0,
-    "precAcc": 13.0,
+    "precAcc": 12.7,
     "precMin": 0,
     "precMax": 0.7
   }

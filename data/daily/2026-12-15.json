@@ -1392,7 +1392,7 @@
     "humAvg": 86.4,
     "humMin": 61.0,
     "humMax": 98.0,
-    "precAcc": 0.3
+    "precAcc": 0.2
   },
   "Y7": {
     "tempAvg": null,
@@ -1707,7 +1707,7 @@
     "humAvg": 79.2,
     "humMin": 6.0,
     "humMax": 100.0,
-    "precAcc": 10.3,
+    "precAcc": 10.2,
     "precMin": 0,
     "precMax": 0.4
   }
