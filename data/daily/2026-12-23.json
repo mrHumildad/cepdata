@@ -357,7 +357,7 @@
     "humAvg": null,
     "humMin": null,
     "humMax": null,
-    "precAcc": 0.1
+    "precAcc": 0.0
   },
   "KP": {
     "tempAvg": 4.7,
@@ -1707,7 +1707,7 @@
     "humAvg": 64.2,
     "humMin": 13.0,
     "humMax": 100.0,
-    "precAcc": 1.7,
+    "precAcc": 1.6,
     "precMin": 0,
     "precMax": 0.6
   }
